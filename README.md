@@ -8,6 +8,7 @@ A machine learning web application that predicts the current price of 1 gram of 
 
 
 git clone https://github.com/Rit-12345105/Gold-Price-Prediction-App.git
+
 cd gold-price-predictor
 
 📋 Overview
@@ -75,7 +76,7 @@ USD/INR: 83.50
 Output:
 
 Predicted Gold Price: 6250.75 INR per gram
-
+```
 📁 Project Structure
 
 gold-price-predictor/
@@ -86,7 +87,7 @@ gold-price-predictor/
 ├── requirements.txt      # Python dependencies
 ├── README.md            # Project documentation
 └── .gitignore           # Git ignore file
-
+```
 🔧 Technical Details
 
 Machine Learning Components
